@@ -1,0 +1,12 @@
+{
+  "schema_version": "2026-12",
+  "source": "https://gridandcell.com/tools/backup-runtime",
+  "appliances": [
+    { "name": "Modern Refrigerator (Inverter)", "running_watts": 150, "duty_cycle": 0.45, "surge_watts": 900 },
+    { "name": "Sump Pump (1/2 HP)", "running_watts": 800, "duty_cycle": 0.15, "surge_watts": 2200 },
+    { "name": "Gas Furnace Blower", "running_watts": 650, "duty_cycle": 0.50, "surge_watts": 1500 },
+    { "name": "Home Wi-Fi Router + ONT + Work Laptop", "running_watts": 95, "duty_cycle": 1.00, "surge_watts": 120 },
+    { "name": "CPAP Machine (No Humidifier)", "running_watts": 45, "duty_cycle": 0.35, "surge_watts": 60 },
+    { "name": "240V Well Pump (1 HP)", "running_watts": 1500, "duty_cycle": 0.10, "surge_watts": 4000 }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "home-battery-v2h-and-balcony-solar-math",
+  "version": "1.0.0",
+  "description": "Zero-dependency TypeScript formulas for usable LFP backup runtime with inverter loss, V2H bidirectional EV charger vs stationary battery ROI, and balcony solar payback.",
+  "type": "module",
+  "main": "src/index.ts",
+  "license": "MIT",
+  "homepage": "https://gridandcell.com",
+  "keywords": ["home-battery", "lfp", "v2h", "bidirectional-ev-charger", "balcony-solar", "backup-power", "energy-storage"],
+  "scripts": {
+    "test": "node test.mjs"
+  }
+}
